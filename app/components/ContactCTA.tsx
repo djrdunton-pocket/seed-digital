@@ -1,4 +1,3 @@
-import { DISCOVERY_URL } from './constants';
 import Eyebrow from './Eyebrow';
 import ContactForm from './ContactForm';
 
@@ -10,33 +9,26 @@ export default function ContactCTA() {
           <div>
             <Eyebrow>Get in touch</Eyebrow>
             <h2 className="mt-6 font-syne text-4xl md:text-5xl font-bold text-[#E2E8F0] mb-6">
-              Let&apos;s find your AI opportunity.
+              Let&apos;s talk.
             </h2>
             <p className="text-[#94A3B8] leading-relaxed mb-8">
-              Request a free 30-minute discovery call using the form and we will
-              get back to you within 24 hours to arrange a time. No pressure, just
-              a clear conversation about what AI could do for your business.
+              Tell me a bit about your business and I&apos;ll get back to you
+              within a day to set up a free 30-minute call. No pressure, just an
+              honest chat about whether AI can actually help.
             </p>
-
-            <a
-              href={DISCOVERY_URL}
-              className="inline-block bg-[#A3E635] text-[#0F172A] px-8 py-4 text-sm tracking-wide hover:bg-[#A3E635]/90 transition-colors mb-8 rounded-xl"
-            >
-              Request a discovery call
-            </a>
 
             <div className="flex flex-col gap-3">
               <div className="flex items-center gap-3">
                 <div className="w-1 h-1 rounded-full bg-[#22C55E]" />
-                <span className="text-sm text-[#94A3B8]">Senior-led, start to finish.</span>
+                <span className="text-sm text-[#94A3B8]">You&apos;ll work with me, not a junior.</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-1 h-1 rounded-full bg-[#22C55E]" />
-                <span className="text-sm text-[#94A3B8]">Response within 24 hours.</span>
+                <span className="text-sm text-[#94A3B8]">I reply within 24 hours.</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-1 h-1 rounded-full bg-[#22C55E]" />
-                <span className="text-sm text-[#94A3B8]">Based in Bath. Happy to meet in person.</span>
+                <span className="text-sm text-[#94A3B8]">I&apos;m in Bath and happy to meet in person.</span>
               </div>
             </div>
           </div>
