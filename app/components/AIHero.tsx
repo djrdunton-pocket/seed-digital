@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { CALENDLY_URL, externalLinkProps } from './constants';
+import { DISCOVERY_URL } from './constants';
 import Eyebrow from './Eyebrow';
 
 const trustItems = [
@@ -33,11 +33,10 @@ export default function AIHero() {
 
           <div className="mt-10 flex flex-col sm:flex-row gap-4">
             <a
-              href={CALENDLY_URL}
-              {...externalLinkProps}
+              href={DISCOVERY_URL}
               className="px-8 py-4 text-sm tracking-wide text-center font-semibold rounded-xl bg-[#A3E635] text-[#0F172A] hover:bg-[#A3E635]/90 transition-colors"
             >
-              Book a discovery call
+              Request a discovery call
             </a>
             <Link
               href="/ai-audit"

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { CALENDLY_URL, externalLinkProps } from './constants';
+import { DISCOVERY_URL } from './constants';
 import Eyebrow from './Eyebrow';
 
 const whatYouGet = [
@@ -56,11 +56,10 @@ export default function Audit() {
             </p>
             <p className="mt-4 text-[#94A3B8]">Delivered in 2 weeks</p>
             <a
-              href={CALENDLY_URL}
-              {...externalLinkProps}
+              href={DISCOVERY_URL}
               className="mt-8 block w-full px-8 py-4 text-sm tracking-wide text-center bg-[#A3E635] text-[#0F172A] hover:bg-[#A3E635]/90 transition-colors rounded-xl"
             >
-              Book a discovery call
+              Request a discovery call
             </a>
           </div>
         </div>

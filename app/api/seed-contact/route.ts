@@ -3,15 +3,24 @@ import { Resend } from 'resend';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
+const esc = (v: unknown) =>
+  String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
+
 export async function POST(request: NextRequest) {
-  const { name, email, business_name, package: pkg, message } = await request.json();
+  const body = await request.json();
+  const name = esc(body.name);
+  const email = esc(body.email);
+  const business_name = esc(body.business_name);
+  const pkg = esc(body.package);
+  const message = esc(body.message).replace(/\n/g, '<br />');
+  const isDiscovery = body.package === 'Discovery call';
 
   try {
-    await resend.emails.send({
+    const { error } = await resend.emails.send({
       from: 'Seed Digital <hello@seed-digital.ai>',
       to: 'hello@seed-digital.ai',
-      replyTo: email,
-      subject: `New enquiry from ${name}`,
+      replyTo: body.email,
+      subject: `${isDiscovery ? 'Discovery call request' : 'New enquiry'} from ${String(body.name ?? '').slice(0, 80)}`,
       html: `
         <h2>New contact form submission</h2>
         <p><strong>Name:</strong> ${name}</p>
@@ -24,6 +33,7 @@ export async function POST(request: NextRequest) {
         <p><a href="mailto:${email}">Reply to ${name}</a></p>
       `,
     });
+    if (error) throw error;
 
     return NextResponse.json({ success: true });
   } catch (error) {

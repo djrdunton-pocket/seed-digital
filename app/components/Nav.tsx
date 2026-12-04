@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { CALENDLY_URL, externalLinkProps } from './constants';
+import { DISCOVERY_URL } from './constants';
 
 const links = [
   { label: 'AI Audit', href: '/ai-audit' },
@@ -44,11 +44,10 @@ export default function Nav() {
           </ul>
 
           <a
-            href={CALENDLY_URL}
-            {...externalLinkProps}
+            href={DISCOVERY_URL}
             className="hidden md:inline-block px-6 py-2.5 text-sm tracking-wide font-semibold rounded-xl bg-[#A3E635] text-[#0F172A] hover:bg-[#A3E635]/90 transition-colors"
           >
-            Book a call
+            Request a call
           </a>
 
           <button
@@ -74,11 +73,10 @@ export default function Nav() {
             </Link>
           ))}
           <a
-            href={CALENDLY_URL}
-            {...externalLinkProps}
+            href={DISCOVERY_URL}
             className="text-sm font-semibold rounded-xl bg-[#A3E635] text-[#0F172A] px-5 py-2 text-center"
           >
-            Book a call
+            Request a call
           </a>
         </div>
       )}

@@ -8,7 +8,7 @@ import ToolAgnostic from '../components/ToolAgnostic';
 import HowItWorksAI from '../components/HowItWorksAI';
 import ContactCTA from '../components/ContactCTA';
 import SiteFooter from '../components/SiteFooter';
-import { CALENDLY_URL, externalLinkProps } from '../components/constants';
+import { DISCOVERY_URL } from '../components/constants';
 
 export const metadata: Metadata = {
   title: 'AI Services · Workflows, automation, strategy & delivery — Seed Digital',
@@ -46,11 +46,10 @@ export default function ServicesPage() {
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4">
               <a
-                href={CALENDLY_URL}
-                {...externalLinkProps}
+                href={DISCOVERY_URL}
                 className="px-8 py-4 text-sm tracking-wide text-center bg-[#A3E635] text-[#0F172A] hover:bg-[#A3E635]/90 transition-colors rounded-xl"
               >
-                Book a discovery call
+                Request a discovery call
               </a>
               <Link
                 href="/ai-audit"

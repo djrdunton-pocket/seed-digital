@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { supabase } from '../../lib/supabase';
 import Script from 'next/script';
 
@@ -17,6 +17,7 @@ declare global {
 const SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY!;
 
 const enquiryOptions = [
+  'Discovery call',
   'AI Audit',
   'AI transformation / consultancy',
   'Website packages',
@@ -36,6 +37,14 @@ export default function ContactForm() {
   const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
   const widgetRef = useRef<string | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
+
+  // Pre-select "Discovery call" when arriving from a "Request a discovery call" CTA
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('enquiry') === 'discovery') {
+      setFormData((d) => ({ ...d, package: 'Discovery call' }));
+    }
+  }, []);
 
   function handleChange(e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) {
     setFormData({ ...formData, [e.target.name]: e.target.value });

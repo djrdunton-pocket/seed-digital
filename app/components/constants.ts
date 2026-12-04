@@ -1,4 +1,6 @@
-export const CALENDLY_URL = "https://calendly.com/djrdunton/talk-to-dan";
+// Discovery calls are requested via the contact form (emails hello@seed-digital.ai).
+// Calendly was retired Dec 2026.
+export const DISCOVERY_URL = "/?enquiry=discovery#contact";
 
 export const externalLinkProps = {
   target: "_blank",

@@ -21,7 +21,7 @@ export default function SiteFooter() {
           </div>
           <div>
             <div className="text-xs tracking-[0.2em] uppercase text-[#94A3B8] mb-4">Get in touch</div>
-            <a href="https://calendly.com/djrdunton/talk-to-dan" target="_blank" rel="noopener noreferrer" className="text-sm text-[#94A3B8] hover:text-[#E2E8F0] transition-colors block mb-2">Book a discovery call</a>
+            <a href="/?enquiry=discovery#contact" className="text-sm text-[#94A3B8] hover:text-[#E2E8F0] transition-colors block mb-2">Request a discovery call</a>
             <a href="mailto:hello@seed-digital.ai" className="text-sm text-[#94A3B8] hover:text-[#E2E8F0] transition-colors block mb-2">hello@seed-digital.ai</a>
             <p className="text-sm text-[#94A3B8]">Bath · Bristol · Somerset</p>
           </div>

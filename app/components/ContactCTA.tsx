@@ -1,4 +1,4 @@
-import { CALENDLY_URL, externalLinkProps } from './constants';
+import { DISCOVERY_URL } from './constants';
 import Eyebrow from './Eyebrow';
 import ContactForm from './ContactForm';
 
@@ -13,17 +13,16 @@ export default function ContactCTA() {
               Let&apos;s find your AI opportunity.
             </h2>
             <p className="text-[#94A3B8] leading-relaxed mb-8">
-              Book a free 30-minute discovery call, or send us a message and we
-              will get back to you within 24 hours. No pressure, no jargon, just
+              Request a free 30-minute discovery call using the form and we will
+              get back to you within 24 hours to arrange a time. No pressure, no jargon, just
               a clear conversation about what AI could do for your business.
             </p>
 
             <a
-              href={CALENDLY_URL}
-              {...externalLinkProps}
+              href={DISCOVERY_URL}
               className="inline-block bg-[#A3E635] text-[#0F172A] px-8 py-4 text-sm tracking-wide hover:bg-[#A3E635]/90 transition-colors mb-8 rounded-xl"
             >
-              Book a discovery call
+              Request a discovery call
             </a>
 
             <div className="flex flex-col gap-3">
