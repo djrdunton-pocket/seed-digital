@@ -25,10 +25,10 @@ export default function AIHero() {
           </h1>
 
           <p className="mt-8 text-lg md:text-xl text-[#94A3B8] max-w-2xl">
-            Most AI advice is hype. I help small businesses across Bath, Bristol
-            and Somerset find the few places AI genuinely saves time and money,
-            then build them. No jargon and no overselling. I will tell you when
-            AI is not the answer.
+            Most AI advice is hype. I work with small businesses across Bath,
+            Bristol and Somerset to find the few places AI actually saves you
+            time and money, and then I build them with you. If AI isn&apos;t the
+            answer, I&apos;ll tell you.
           </p>
 
           <div className="mt-10 flex flex-col sm:flex-row gap-4">

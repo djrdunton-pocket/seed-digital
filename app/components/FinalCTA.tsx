@@ -9,7 +9,7 @@ export default function FinalCTA() {
         </h2>
 
         <p className="mt-6 text-lg text-[#94A3B8] max-w-2xl mx-auto">
-          Request a free 30-minute discovery call. No pressure, no jargon, just a
+          Request a free 30-minute discovery call. No pressure, just a
           clear conversation about what AI could do for your business.
         </p>
 

@@ -4,7 +4,7 @@ import Eyebrow from './Eyebrow';
 
 const whatYouGet = [
   'A deep look at how your business actually works today',
-  'Clear, prioritised recommendations, no jargon, no fluff',
+  'Clear, prioritised recommendations you can act on',
   'A practical roadmap showing what to do, and in what order',
   'Each step scoped so you know the effort and skills involved',
   'A debrief session to walk through it together',

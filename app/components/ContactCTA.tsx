@@ -14,7 +14,7 @@ export default function ContactCTA() {
             </h2>
             <p className="text-[#94A3B8] leading-relaxed mb-8">
               Request a free 30-minute discovery call using the form and we will
-              get back to you within 24 hours to arrange a time. No pressure, no jargon, just
+              get back to you within 24 hours to arrange a time. No pressure, just
               a clear conversation about what AI could do for your business.
             </p>
 
@@ -28,7 +28,7 @@ export default function ContactCTA() {
             <div className="flex flex-col gap-3">
               <div className="flex items-center gap-3">
                 <div className="w-1 h-1 rounded-full bg-[#22C55E]" />
-                <span className="text-sm text-[#94A3B8]">Senior-led. No jargon.</span>
+                <span className="text-sm text-[#94A3B8]">Senior-led, start to finish.</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-1 h-1 rounded-full bg-[#22C55E]" />
