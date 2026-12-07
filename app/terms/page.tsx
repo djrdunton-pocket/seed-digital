@@ -1,6 +1,7 @@
 export const metadata = {
     title: 'Terms and Conditions · Seed Digital',
     description: 'Terms and conditions for Seed Digital web design services.',
+    alternates: { canonical: 'https://seed-digital.ai/terms' },
   };
   
   export default function TermsPage() {

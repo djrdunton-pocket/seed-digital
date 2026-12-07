@@ -1,6 +1,7 @@
 export const metadata = {
     title: 'Privacy Policy · Seed Digital',
     description: 'Privacy policy for Seed Digital web design services.',
+    alternates: { canonical: 'https://seed-digital.ai/privacy' },
   };
   
   export default function PrivacyPage() {

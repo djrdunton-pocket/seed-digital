@@ -1,6 +1,7 @@
 export const metadata = {
     title: 'Cookie Policy · Seed Digital',
     description: 'Cookie policy for Seed Digital web design services.',
+    alternates: { canonical: 'https://seed-digital.ai/cookies' },
   };
   
   export default function CookiesPage() {
